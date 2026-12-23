@@ -50,6 +50,14 @@ export default function Home() {
     <section id="expertise" className="section shell"><div className="section-heading"><div><p className="eyebrow muted">01 / WHAT WE DO</p><h2>Capabilities built<br/>for what’s next.</h2></div><p>Whether you need to investigate a problem, organize complex information or build a working solution, we combine research, systems design and practical engineering.</p></div>
       <div className="service-grid">{services.map(s=><article className="service" key={s.number}><div className="service-top"><span>{s.number} / {s.tag}</span><span className="arrow">↗</span></div><h3>{s.title}</h3><p>{s.detail}</p><div className="service-line"/></article>)}</div><p style={{marginTop:30}}><a className="text-link dark-link" href="/services">Explore all services and potential deliverables <span aria-hidden="true">↗</span></a></p>
     </section>
+    <section id="mapsa" className="section shell" aria-labelledby="mapsa-heading">
+      <div className="section-heading">
+        <div><p className="eyebrow muted">AI PRODUCTS, SERVICES AND AGENTS</p><h2 id="mapsa-heading">Explore MAPSA.</h2></div>
+        <div><p>Find AI tools, get help improving a business workflow, or discuss a task an AI agent could support.</p>
+          <a className="button primary" href="/mapsa">Explore MAPSA <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
     <section id="approach" className="dark-section"><div className="shell"><div className="section-heading dark-heading"><div><p className="eyebrow">02 / OUR METHOD</p><h2>Clarity first.<br/><em>Capability follows.</em></h2></div><p>Our work begins with the question, not the technology. We examine the evidence, define the requirements, develop an appropriate solution and test it against the intended outcome.</p></div>
       <div className="steps">{approach.map(a=><article key={a.step}><span className="step-number">{a.step}</span><h3>{a.name}</h3><p>{a.description}</p></article>)}</div></div></section>
     <section id="diagnostic" className="section shell" aria-labelledby="diagnostic-heading"><div className="section-heading"><div><p className="eyebrow muted">INTERACTIVE DEMONSTRATION</p><h2 id="diagnostic-heading">Explore your AI<br/>verification readiness.</h2></div><div><p>Try our free 12-question AI Verification Capacity Diagnostic. Explore six areas of organisational AI oversight and receive a self-reported screening report with practical improvement priorities.</p><p>This is an indicative self-assessment, not an independent audit, certification or validated measure of organisational capability.</p><a className="button primary" href="https://maxyron-ai-verification.vercel.app/" target="_blank" rel="noopener noreferrer">Try the AI Verification Diagnostic <span aria-hidden="true">↗</span></a></div></div></section>
