@@ -21,7 +21,9 @@ for (const candidate of ['SEKA', 'KEMAS']) {
   assert.ok(products.includes("name: '" + candidate + "'"));
   assert.ok(home.includes('<h3>' + candidate + '</h3>'));
 }
-assert.ok(!home.includes('MAPSA'), 'Do not publish private programme content implicitly');
+assert.ok(home.includes('href="/mapsa"'), 'MAPSA overview must be discoverable');
+assert.match(readFileSync('app/mapsa/page.tsx','utf8'), /robots: \{ index: false, follow: false \}/);
+assert.ok(!home.includes('27 registered candidates'), 'Do not expose unreviewed candidate inventory');
 assert.match(style, /--home-navy:/);
 assert.match(style, /--home-amber:/);
 assert.match(style, /--home-orange:/);

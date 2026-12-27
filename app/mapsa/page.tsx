@@ -23,12 +23,7 @@ export default function MapsaPage() {
           <a className="wordmark" href="/" aria-label="MAXYRON home">
             <span className="mark">M<span>.</span></span><span>MAXYRON</span>
           </a>
-          <nav aria-label="Main navigation">
-            <a href="/">Home</a>
-            <a href="/mapsa" aria-current="page">MAPSA</a>
-            <a href="/products">Products</a>
-            <a href="/services">Services</a>
-          </nav>
+          <nav aria-label="Main navigation"><a href="/">Home</a><a href="/services">Services</a><a href="/products">Products</a><a href="/mapsa" aria-current="page">MAPSA</a><a href="/learning">Learning</a><a href="/research">Research</a><a href="/#work">Current work</a><a href="/#about">About</a><a href="mailto:hello@maxyron.com?subject=MAXYRON%20enquiry">Contact</a></nav>
         </div>
       </header>
 

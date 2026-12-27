@@ -19,5 +19,7 @@ for (const [route,id] of [['research','research-fields'],['research','publicatio
 assert.ok(home.includes('href="/services#ai-engineering"'));
 assert.match(read('app/services/page.tsx'), /id: 'ai-engineering'/);
 assert.ok(home.includes('href="/spiritual-consciousness"'));
-assert.ok(!home.includes('MAPSA'));
+assert.ok(home.includes('href="/mapsa"'), 'MAPSA overview must be discoverable');
+assert.match(readFileSync('app/mapsa/page.tsx','utf8'), /robots: \{ index: false, follow: false \}/);
+assert.ok(!home.includes('27 registered candidates'), 'Do not expose unreviewed candidate inventory');
 console.log('PASS: scoped editorial styles, interdisciplinary routes, provenance framework and public-readiness boundaries.');

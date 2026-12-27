@@ -1,0 +1,3 @@
+# Stage 6B.05 — Homepage and navigation
+
+2026-12-27. Align core navigation across six corporate pages, preserve homepage infrastructure shortcut, service approach link, contact mailto and established anchors. Add contextual homepage links to original frameworks and protected Learning introduction; MAPSA remains cross-functional. Update two obsolete MAPSA exclusion assertions to require overview discovery and noindex, prohibit unreviewed candidate count. No change to private publication gates or sitemap. Local build, regression execution and visual acceptance pending. No deployment or production merge.
