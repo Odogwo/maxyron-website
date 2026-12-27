@@ -1,0 +1,3 @@
+# Stage 6B.03 — Spiritual Consciousness
+
+2026-12-27. Selective port from feat/spiritual-consciousness-modular-experiences (d6597436a1f10e57c13a5a03a0cc323eff7ce1b0). Preserve public overview, add noindex Bible prototype and 66-book search/filter using original coordinates. Keep Scripture Memory as planned, no private notes or historical aggregate metrics. Sons of God route and navigation withheld pending publication approval; original branch and contract remain intact. Do not copy private source material. Current source metadata review, runtime build, browser testing and release approval outstanding. No sitemap change, production merge or deployment.

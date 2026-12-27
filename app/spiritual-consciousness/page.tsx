@@ -24,7 +24,7 @@ export default function SpiritualConsciousnessPage() {
     </header>
     <section aria-labelledby="domains"><h2 id="domains">Areas of development</h2>
       <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(230px,1fr))',gap:'1.5rem'}}>
-        {domains.map(domain=><article key={domain.title} style={{border:'1px solid #8886',borderRadius:12,padding:'1.25rem'}}><h3>{domain.title}</h3><p>{domain.description}</p></article>)}
+        {domains.map(domain=><article key={domain.title} style={{border:'1px solid #8886',borderRadius:12,padding:'1.25rem'}}><h3>{domain.title}</h3><p>{domain.description}</p>{domain.title === "Bible Knowledge" && <p><a href="/spiritual-consciousness/bible">Explore Bible book identities →</a></p>}</article>)}
       </div>
     </section>
     <section style={{marginTop:'3rem'}} aria-labelledby="method"><h2 id="method">Method and boundaries</h2>
