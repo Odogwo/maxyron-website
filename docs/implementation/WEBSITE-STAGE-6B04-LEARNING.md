@@ -1,0 +1,3 @@
+# Stage 6B.04 — Learning gateway
+
+2026-12-27. Reviewed standalone maxyron-learning development docs/STATE.md, including 29 November protected pilot journal verification. Corporate Learning page now introduces independent application and pilot enquiry; no direct learner sign-in or registration link until external access flow is verified and release approved. Preserve existing domains and spiritual links. Historical feature/learning-shell-r1 remains intact; no app, auth, database, private learner records or CI copied. Use existing editorial feature styling. No changes to standalone application. Local build and browser testing pending. No production merge or deployment.

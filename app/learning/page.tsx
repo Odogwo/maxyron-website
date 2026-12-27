@@ -12,7 +12,7 @@ const domains = [
   { title: 'Mathematics & Physics', area: 'QUANTITATIVE REASONING', status: 'Planned domain', description: 'Conceptual understanding, problem solving, proofs and practical transfer across mathematical and physical ideas.' },
   { title: 'English & Vocabulary', area: 'LANGUAGE', status: 'Planned domain', description: 'Vocabulary relationships, expression, reading, grammar and retrieval-oriented language learning.' },
   { title: 'Psychology Knowledge Mastery', area: 'HUMAN UNDERSTANDING', status: 'Application candidate', description: 'Guided exploration and practice of psychological concepts; a separate application exists but MAXYRON integration is not verified.' },
-  { title: 'Memory & Learning Science', area: 'LEARNING METHODS', status: 'Planned shared capability', description: 'Retrieval, spaced practice, explanation, feedback and transfer used where appropriate across learning domains.' },
+  { title: 'Memory & Learning Science', area: 'LEARNING METHODS', status: 'Developing learning methods', description: 'Retrieval, spaced practice, explanation, feedback and transfer used where appropriate across learning domains.' },
   { title: 'Spiritual Reflection & Practical Living', area: 'REFLECTION', status: 'Proposed platform', description: 'Interdisciplinary reflection on faith, prayer, consciousness, philosophy, personal development and meaningful living.' },
 ];
 
@@ -27,6 +27,16 @@ export default function LearningPage() {
       <p className="eyebrow"><span className="pulse"/> LEARNING / PRACTICE / MASTERY</p>
       <h1>Knowledge that<br/><em>becomes capability.</em></h1>
       <p>MAXYRON explores learning systems that connect understanding, deliberate practice and evidence of independent performance. This page introduces developing and proposed learning areas, rather than an enrolment catalogue or accredited school.</p>
+    </div></section>
+    <section className="learning-feature" aria-labelledby="learning-platform-title"><div className="shell">
+      <div className="learning-section-head"><p className="eyebrow muted">LEARNING PLATFORM / PROTECTED PILOT</p><h2 id="learning-platform-title">MAXYRON Learning</h2></div>
+      <article className="learning-feature-card"><div>
+        <span className="learning-tag">INDEPENDENT LEARNING APPLICATION</span>
+        <h3>From study to demonstrated capability.</h3>
+        <p>A developing learning environment for structured study, practice, reflection and evidence of mastery. Learner accounts and private journals are managed separately from this corporate website.</p>
+        <p>Protected pilot testing is in progress. Public registration is closed; access for additional learners requires review.</p>
+        <a className="text-link dark-link" href="mailto:hello@maxyron.com?subject=MAXYRON%20Learning%20pilot%20enquiry">Enquire about the learning pilot <span aria-hidden="true">↗</span></a>
+      </div><div className="learning-feature-motif" aria-hidden="true"><span>STUDY</span><span>PRACTISE</span><span>REFLECT</span></div></article>
     </div></section>
     <section className="shell" aria-label="Spiritual Consciousness programme" style={{paddingTop:"2rem",paddingBottom:"2rem"}}><h2>Spiritual Consciousness</h2><p>Explore the developing MAXYRON programme connecting Bible knowledge, Scripture memory and disciplined spiritual reflection.</p><a href="/spiritual-consciousness">Explore Spiritual Consciousness</a></section>
     <section className="shell learning-principles" aria-labelledby="learning-principles-title">
