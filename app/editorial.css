@@ -80,3 +80,23 @@ main.editorial-page h2 { font-family: var(--editorial-serif); font-weight: 400; 
   .editorial-page .button { white-space: normal; }
   .editorial-page.spiritual-editorial section > div { grid-template-columns: minmax(0, 1fr) !important; }
 }
+
+/* Stage 6B.06 — integrated programme presentation */
+.mapsa-page .products-hero h1 { max-width: 19ch; overflow-wrap: break-word; }
+.mapsa-page .products-hero p { max-width: 70ch; }
+.mapsa-page section[aria-labelledby="commercial-areas"] { padding-block: clamp(40px,6vw,80px); }
+.mapsa-page .product-candidate-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px; margin-top:28px; }
+.mapsa-page .product-candidate { background:#fff8ea; border:1px solid var(--line); border-top:4px solid var(--editorial-amber); padding:24px; }
+.mapsa-page .product-candidate:nth-child(2) { border-top-color:var(--teal); background:var(--paper); }
+.mapsa-page section[aria-labelledby="enterprise-capability"] { background:var(--editorial-amber-soft); border-left:5px solid var(--editorial-amber); padding:clamp(24px,4vw,48px); margin-block:32px; }
+.editorial-page .site-header nav a[aria-current="page"] { text-decoration:underline; text-decoration-color:var(--editorial-orange); text-underline-offset:6px; }
+.editorial-page .site-header nav a:focus-visible { outline:2px solid var(--teal); outline-offset:4px; }
+.framework-page .framework-breadcrumb { flex-wrap:wrap; overflow-wrap:anywhere; }
+.framework-page .framework-card, .framework-page .framework-panel { min-width:0; overflow-wrap:break-word; }
+.bible-experience .bible-intro { background:#fff8ea; border-bottom:5px solid var(--editorial-amber); padding:clamp(20px,4vw,40px); margin-top:24px; }
+.bible-experience .bible-controls { display:flex; flex-wrap:wrap; gap:16px; margin-block:20px; align-items:end; }
+.bible-experience .bible-controls label { display:grid; gap:6px; flex:1 1 180px; min-width:0; }
+.bible-experience .bible-controls :is(input,select) { width:100%; min-width:0; min-height:44px; padding:10px; border:1px solid #7c9289; border-radius:3px; background:white; color:var(--editorial-navy); font:inherit; }
+.bible-experience .bible-controls :is(input,select):focus-visible { outline:2px solid var(--teal); outline-offset:3px; }
+@media(max-width:800px){.mapsa-page .product-candidate-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.editorial-page .site-header nav{flex-wrap:wrap;}}
+@media(max-width:600px){.mapsa-page .product-candidate-grid{grid-template-columns:minmax(0,1fr);}.mapsa-page .products-hero h1{font-size:clamp(2rem,9vw,3rem);}.bible-experience .bible-controls{display:grid;grid-template-columns:minmax(0,1fr);}}

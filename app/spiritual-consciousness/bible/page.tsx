@@ -18,13 +18,13 @@ const areas = [
 ];
 
 export default function BiblePage() {
-  return <main className="editorial-page spiritual-editorial" style={{maxWidth:1100,margin:'0 auto',padding:'3rem 1.5rem',lineHeight:1.65}}>
+  return <main className="editorial-page spiritual-editorial bible-experience" style={{maxWidth:1100,margin:'0 auto',padding:'3rem 1.5rem',lineHeight:1.65}}>
     <Link href="/spiritual-consciousness" style={{ color: '#0a6d63' }}>← Spiritual Consciousness</Link>
-    <p style={{ marginTop: 32, letterSpacing: '.12em', fontWeight: 700, color: '#28796f' }}>DEDICATED EXPERIENCE / IN DEVELOPMENT</p>
+    <div className="bible-intro"><p style={{ marginTop: 0, letterSpacing: '.12em', fontWeight: 700, color: '#28796f' }}>DEDICATED EXPERIENCE / IN DEVELOPMENT</p>
     <h1 style={{ fontSize: 'clamp(40px, 7vw, 76px)', margin: '12px 0' }}>Bible Knowledge</h1>
     <p style={{ maxWidth: 760, fontSize: 19, lineHeight: 1.8 }}>A structured environment for Scripture study, Bible Knowledge Architecture, memory systems and learning. Original source identities and interpretation boundaries are preserved.</p>
-    <p style={{ color: '#526e68' }}>The book identity explorer is a prototype; other learning functions are planned; the historical corpus is not being publicly exposed or silently migrated.</p>
-    <section aria-label="Bible Knowledge areas" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: 18, marginTop: 40 }}>
+    <p style={{ color: '#526e68' }}>The book identity explorer is a prototype; other learning functions are planned; the historical corpus is not being publicly exposed or silently migrated.</p></div>
+    <section aria-label="Bible Knowledge areas" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))', gap: 18, marginTop: 40 }}>
       {areas.map(([title, detail]) => <article key={title} style={{ border: '1px solid #cddbd2', borderRadius: 12, padding: 25, background: 'white' }}>
         <h2 style={{ fontSize: 22, marginTop: 0 }}>{title}</h2><p style={{ lineHeight: 1.7 }}>{detail}</p>
         <span style={{ color: '#667875', fontSize: 13 }}>Source integration pending validation</span>
