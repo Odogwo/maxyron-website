@@ -230,3 +230,7 @@ The /infrastructure route on the corporate website redirects to the owner-privat
 - **Design and governance:** preserved original MAXYRON visual identity, four R1 service divisions, diagnostic integration, contact mailto behavior and independent application boundaries.
 - **Detailed audit:** `docs/implementation/WEBSITE-STAGE-5B-HOMEPAGE-REFINEMENT-2026-11-11.md`.
 - **Status:** source implementation completed; fresh GitHub Actions build, Vercel deployment and live desktop/mobile acceptance remain pending. Do not claim the new CTAs are live until checked.
+
+## 2026-12-27 — Homepage editorial reconciliation (development only)
+
+Drawbridge-inspired homepage implementation and local acceptance instructions: [WEBSITE-HOMEPAGE-DRAWBRIDGE-RECONCILIATION-2026-12-27.md](implementation/WEBSITE-HOMEPAGE-DRAWBRIDGE-RECONCILIATION-2026-12-27.md). R1, four service areas, MAPSA privacy, existing route and product maturity boundaries retained. The development branch is for MacBook review; no production acceptance, deployment or remote CI is implied.

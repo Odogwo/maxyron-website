@@ -43,3 +43,7 @@ Append date, change, why, evidence (commit/deployment/screenshot), verification 
 ## 2026-11-11 — Infrastructure shortcut
 
 The /infrastructure route on the corporate website redirects to the owner-private MAXYRON Infrastructure Control Centre. The destination enforces ChatGPT sign-in. The redirect serves an empty response and is excluded from indexing. Operational records remain in the MAXYRON Infrastructure repository. Check the production response and destination access policy after deployment.
+
+## 2026-12-27 — Drawbridge-inspired editorial refinement
+
+Prepared a development-only homepage reconciliation, preserving MAXYRON identity and R1/MAPSA governance. See [implementation audit and MacBook acceptance](implementation/WEBSITE-HOMEPAGE-DRAWBRIDGE-RECONCILIATION-2026-12-27.md). Production remains unchanged.
