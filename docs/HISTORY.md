@@ -47,3 +47,7 @@ The /infrastructure route on the corporate website redirects to the owner-privat
 ## 2026-12-27 — Drawbridge-inspired editorial refinement
 
 Prepared a development-only homepage reconciliation, preserving MAXYRON identity and R1/MAPSA governance. See [implementation audit and MacBook acceptance](implementation/WEBSITE-HOMEPAGE-DRAWBRIDGE-RECONCILIATION-2026-12-27.md). Production remains unchanged.
+
+## 2026-12-27 — Stage 5C editorial reconciliation
+
+Applied the shared editorial system across public corporate overview pages plus field discovery and a proposed publication framework on the homepage. [Stage 5C record](implementation/WEBSITE-STAGE-5C-EDITORIAL-RECONCILIATION-2026-12-27.md). No MAPSA, learner application or production changes.

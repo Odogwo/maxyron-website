@@ -47,7 +47,7 @@ const services = [
 ];
 
 export default function ServicesPage() {
-  return <main>
+  return <main className="editorial-page">
     <header className="site-header"><div className="shell nav">
       <a className="wordmark" href="/" aria-label="MAXYRON home"><span className="mark">M<span>.</span></span><span>MAXYRON</span></a>
       <nav aria-label="Main navigation"><a href="/">Home</a><a href="/services" aria-current="page">Services</a><a href="/products">Products</a><a href="/learning">Learning</a><a href="/research">Research</a><a href="/#approach">Approach</a><a href="/#about">About</a><a href="mailto:hello@maxyron.com?subject=MAXYRON%20enquiry">Contact</a></nav>
@@ -57,7 +57,7 @@ export default function ServicesPage() {
     <section className="service-hero">
       <div className="shell">
         <p className="eyebrow"><span className="pulse"/> WHAT WE DO / CLIENT SERVICES</p>
-        <h1>Clear questions.<br/><em>Working solutions.</em></h1>
+        <h1>Bring us<br/><em>the complexity.</em></h1>
         <p>MAXYRON combines research, systems architecture, engineering and careful verification. Explore the four ways we can help scope a problem and develop an appropriate response.</p>
         <a className="button primary" href="mailto:hello@maxyron.com?subject=MAXYRON%20service%20enquiry">Discuss your project <span aria-hidden="true">↗</span></a>
       </div>

@@ -234,3 +234,7 @@ The /infrastructure route on the corporate website redirects to the owner-privat
 ## 2026-12-27 — Homepage editorial reconciliation (development only)
 
 Drawbridge-inspired homepage implementation and local acceptance instructions: [WEBSITE-HOMEPAGE-DRAWBRIDGE-RECONCILIATION-2026-12-27.md](implementation/WEBSITE-HOMEPAGE-DRAWBRIDGE-RECONCILIATION-2026-12-27.md). R1, four service areas, MAPSA privacy, existing route and product maturity boundaries retained. The development branch is for MacBook review; no production acceptance, deployment or remote CI is implied.
+
+## 2026-12-27 — Stage 5C editorial reconciliation (development only)
+
+Expanded the Drawbridge-inspired design to corporate overview routes, refined editorial language, added interdisciplinary field pathways and a provenance-conscious publishing framework. Public maturity boundaries and private MAPSA governance remain unchanged. [Stage 5C implementation and local review](implementation/WEBSITE-STAGE-5C-EDITORIAL-RECONCILIATION-2026-12-27.md). MacBook visual acceptance pending; no production rollout.

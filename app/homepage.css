@@ -123,3 +123,35 @@
   .homepage .footer-links { gap: 12px 18px; }
 }
 @media (prefers-reduced-motion: reduce) { .homepage .button:hover { transform: none; } }
+
+/* Stage 5C: field discovery and provenance-led editorial framework. */
+.homepage .knowledge-section .section-heading h2 em,
+.homepage .publishing-section .section-heading h2 em {
+  color: var(--home-orange);
+  font-style: italic;
+}
+.homepage .field-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: 44px;
+  border-block: 1px solid var(--line);
+}
+.homepage .field-list article { border-bottom: 1px solid var(--line); padding: 26px 22px 26px 0; }
+.homepage .field-list article:nth-last-child(-n+3) { border-bottom: 0; }
+.homepage .field-list h3, .homepage .publishing-steps h3 { font: 400 1.45rem/1.25 var(--home-serif); margin: 0 0 10px; }
+.homepage .field-list p, .homepage .publishing-steps p { font-size: 1rem; line-height: 1.65; color: var(--home-muted); }
+.homepage .field-list .text-link { display: inline-block; color: var(--teal); }
+.homepage .publishing-section { padding: clamp(64px, 8vw, 108px) 0; background: #edf1eb; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.homepage .publishing-steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; list-style: none; padding: 0; margin: 0 0 36px; }
+.homepage .publishing-steps li { padding: 22px 0 0; border-top: 4px solid var(--teal); }
+.homepage .publishing-steps li:nth-child(4) { border-top-color: var(--home-orange); }
+.homepage .publishing-section .text-link { display: inline-block; color: var(--teal); }
+@media (max-width: 850px) {
+  .homepage .field-list, .homepage .publishing-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .homepage .field-list article:nth-last-child(3) { border-bottom: 1px solid var(--line); }
+}
+@media (max-width: 600px) {
+  .homepage .field-list, .homepage .publishing-steps { grid-template-columns: 1fr; }
+  .homepage .field-list article:nth-last-child(2) { border-bottom: 1px solid var(--line); }
+  .homepage .field-list article { padding-right: 0; }
+}

@@ -1,0 +1,74 @@
+/* MAXYRON corporate editorial system — Stage 5C.
+   Scoped to public overview pages, not learner or product applications. */
+.editorial-page {
+  --editorial-navy: #0b2133;
+  --editorial-deep: #091a29;
+  --editorial-amber: #ffb643;
+  --editorial-orange: #a94b17;
+  --editorial-muted: #4d6368;
+  --editorial-serif: Georgia, 'Times New Roman', serif;
+  color: var(--editorial-navy);
+}
+.editorial-page .site-header { background: var(--paper); }
+.editorial-page .site-header .mark { background: var(--teal); }
+.editorial-page .site-header nav { gap: 20px; color: var(--editorial-navy); }
+.editorial-page .nav-cta { background: var(--editorial-navy); color: white; border-color: var(--editorial-navy); white-space: nowrap; }
+.editorial-page .eyebrow { font-size: .75rem; letter-spacing: .13em; line-height: 1.5; }
+.editorial-page :is(.service-hero, .products-hero, .research-hero, .learning-hero) {
+  background: var(--paper);
+  border-bottom: 5px solid var(--editorial-amber);
+  padding: clamp(64px, 8vw, 105px) 0;
+}
+.editorial-page :is(.service-hero, .products-hero, .research-hero, .learning-hero) h1 {
+  font-family: var(--editorial-serif);
+  font-weight: 400;
+  font-size: clamp(2.8rem, 6.5vw, 5.25rem);
+  letter-spacing: -.052em;
+  line-height: 1.05;
+  color: var(--editorial-navy);
+}
+main.editorial-page h1 em { color: var(--editorial-orange); font-style: italic; }
+.editorial-page :is(.service-hero, .products-hero, .research-hero, .learning-hero) p:not(.eyebrow) { color: var(--editorial-muted); font-size: 1.125rem; line-height: 1.75; }
+main.editorial-page h2 { font-family: var(--editorial-serif); font-weight: 400; letter-spacing: -.045em; line-height: 1.1; }
+.editorial-page :is(.service-entry, .product-feature-card, .product-candidate, .research-area, .research-pathway-grid, .learning-feature-card, .learning-domain) h3 {
+  font-family: var(--editorial-serif);
+  font-weight: 400;
+  letter-spacing: -.025em;
+  line-height: 1.25;
+}
+.editorial-page :is(.product-candidate, .research-area, .learning-domain) { border-radius: 3px; border-top: 4px solid var(--teal); }
+.editorial-page :is(.product-candidate, .research-area, .learning-domain) p { color: var(--editorial-muted); font-size: 1rem; line-height: 1.7; }
+.editorial-page :is(.product-feature-card, .learning-feature-card) { border-radius: 3px; }
+.editorial-page :is(.product-feature-card, .learning-feature-card) p:not(.product-caution), .editorial-page .service-entry-body ul { font-size: 1rem; color: var(--editorial-muted); }
+.editorial-page .product-feature-art { background: radial-gradient(circle at center, #176b66, var(--editorial-navy)); }
+.editorial-page .art-label { color: var(--editorial-amber); }
+.editorial-page .learning-feature-motif { background: var(--editorial-navy); color: white; border-top: 5px solid var(--editorial-amber); }
+.editorial-page :is(.products-candidates, .research-areas, .learning-feature) { background: #edf1eb; }
+.editorial-page :is(.candidate-status, .product-status, .learning-state) { font-size: .75rem; line-height: 1.4; }
+.editorial-page :is(.candidate-category, .research-area-label, .research-area-detail, .learning-area, .learning-tag, .service-entry-head > span) { font-size: .75rem; }
+.editorial-page .research-area-detail { color: var(--editorial-muted); }
+.editorial-page :is(.dark-section, .research-pathways) { background: var(--editorial-navy); color: white; }
+.editorial-page :is(.dark-section, .research-pathways) .eyebrow { color: var(--editorial-amber); }
+.editorial-page .dark-section h2 em { color: var(--lime); font-style: italic; }
+.editorial-page :is(.dark-section, .research-pathways) a:focus-visible { outline-color: var(--lime); }
+.editorial-page .contact-section { background: var(--lime); }
+.editorial-page .contact-section .button { background: var(--editorial-navy); white-space: normal; }
+.editorial-page .contact-section a:focus-visible { outline-color: var(--editorial-navy); }
+.editorial-page .footer { background: var(--editorial-deep); }
+.editorial-page .footer-links { flex-wrap: wrap; gap: 18px 24px; }
+.editorial-page .footer a:hover { color: var(--lime); }
+.editorial-page .button { font-size: .9rem; min-height: 48px; line-height: 1.4; border-radius: 3px; }
+.editorial-page .text-link { font-size: .875rem; }
+.editorial-page.spiritual-editorial h1,
+.editorial-page.spiritual-editorial h3 { font-family: var(--editorial-serif); font-weight: 400; }
+.editorial-page.spiritual-editorial header { border-bottom: 5px solid var(--editorial-amber); padding-bottom: 28px; }
+.editorial-page.spiritual-editorial article { background: #fbfcf9; border-top: 4px solid var(--teal) !important; }
+.editorial-page.spiritual-editorial a { color: var(--teal); text-decoration: underline; text-underline-offset: 4px; }
+.editorial-page.spiritual-editorial nav { flex-wrap: wrap; gap: 10px; }
+@media (max-width: 1100px) { .editorial-page .site-header nav { gap: 12px 18px; } }
+@media (max-width: 600px) {
+  .editorial-page :is(.service-hero, .products-hero, .research-hero, .learning-hero) p:not(.eyebrow) { font-size: 1rem; }
+  .editorial-page .footer-links { gap: 12px 18px; }
+  .editorial-page .button { white-space: normal; }
+  .editorial-page.spiritual-editorial section > div { grid-template-columns: minmax(0, 1fr) !important; }
+}

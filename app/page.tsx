@@ -42,7 +42,7 @@ export default function Home() {
     <section className="hero shell" aria-labelledby="hero-heading">
       <div className="hero-content">
         <p className="eyebrow"><span className="pulse"/> ENGINEERING INTELLIGENT SYSTEMS</p>
-        <h1 id="hero-heading">From complex knowledge to <em>working systems.</em></h1>
+        <h1 id="hero-heading">We turn complex knowledge into <em>working systems.</em></h1>
         <p className="hero-lede">Maxyron brings research, artificial intelligence, automation and knowledge architecture together to make complex problems clearer, decisions more defensible and systems more useful.</p>
         <div className="hero-actions"><a className="button primary" href="/services">Explore our services</a><a className="button secondary" href="/products">Explore our products</a></div>
       </div>
@@ -66,7 +66,7 @@ export default function Home() {
       <div className="steps">{approach.map(a=><article key={a.step}><span className="step-number">{a.step}</span><h3>{a.name}</h3><p>{a.description}</p></article>)}</div></div></section>
     <section id="work" className="work-section" aria-labelledby="work-heading">
       <div className="shell">
-        <div className="section-heading dark-heading"><div><p className="eyebrow">SELECTED SYSTEMS</p><h2 id="work-heading">From inquiry to <em>application.</em></h2></div><p>Explore an existing demonstration and selected product candidates. Their status matters: development is not the same as availability.</p></div>
+        <div className="section-heading dark-heading"><div><p className="eyebrow">SELECTED SYSTEMS</p><h2 id="work-heading">The laboratory is open.</h2></div><p>Explore an existing demonstration and selected systems being developed or evaluated. Development is not the same as availability.</p></div>
         <article id="diagnostic" className="work-row" aria-labelledby="diagnostic-heading">
           <div className="work-category">AI · GOVERNANCE</div>
           <div><h3 id="diagnostic-heading">AI Verification Capacity Diagnostic</h3><p>Try our free 12-question assessment of six areas of organisational AI oversight. Receive indicative improvement priorities from your self-reported responses.</p><p className="work-caution">This is an indicative self-assessment, not an independent audit, certification or validated measure of organisational capability.</p><a className="button work-button" href="https://maxyron-ai-verification.vercel.app/" target="_blank" rel="noopener noreferrer">Try the AI Verification Diagnostic</a></div>
@@ -78,10 +78,30 @@ export default function Home() {
       </div>
     </section>
     <section className="section shell knowledge-section" aria-labelledby="knowledge-heading">
-      <div className="section-heading"><div><p className="eyebrow">KNOWLEDGE &amp; MASTERY</p><h2 id="knowledge-heading">Research deeply.<br/>Learn with purpose.</h2></div><p>Knowledge informs what we build. Learning develops the capability to understand, apply and evaluate it.</p></div>
+      <div className="section-heading"><div><p className="eyebrow">KNOWLEDGE &amp; MASTERY</p><h2 id="knowledge-heading">Explore by field.<br/><em>Discover by connection.</em></h2></div><p>Knowledge informs what we build. Learning develops the capability to understand, apply and evaluate it.</p></div>
       <div className="knowledge-grid">
         <article><p className="eyebrow">RESEARCH</p><h3>Evidence into understanding.</h3><p>Explore MAXYRON’s research and knowledge directions, from AI and evidence to interdisciplinary inquiry.</p><a className="text-link" href="/research">Explore research</a></article>
         <article><p className="eyebrow">LEARNING &amp; MASTERY</p><h3>Understanding into capability.</h3><p>Discover the learning and mastery portfolio, its disciplines, systems and approaches to applied understanding.</p><a className="text-link" href="/learning">Explore learning</a></article>
+      </div>
+      <div className="field-list" aria-label="Interdisciplinary knowledge fields">
+        <article><h3>Artificial intelligence</h3><p>Applications, agents, automation and verification.</p><a className="text-link" href="/services#ai-engineering">Explore AI engineering</a></article>
+        <article><h3>Research methods</h3><p>Evidence, study design and defensible inquiry.</p><a className="text-link" href="/research#research-fields">Explore research</a></article>
+        <article><h3>Knowledge architecture</h3><p>Structured concepts, connected information and provenance.</p><a className="text-link" href="/research#research-fields">Explore knowledge systems</a></article>
+        <article><h3>Mathematics &amp; physics</h3><p>Quantitative reasoning and problem-solving in the learning portfolio.</p><a className="text-link" href="/learning#learning-domains">Explore learning domains</a></article>
+        <article><h3>Human understanding</h3><p>Psychology, philosophy, behaviour and practical reflection.</p><a className="text-link" href="/research#research-fields">Explore human inquiry</a></article>
+        <article><h3>Scripture &amp; meaning</h3><p>Source-conscious spiritual inquiry, memory and reflection.</p><a className="text-link" href="/spiritual-consciousness">Explore Spiritual Consciousness</a></article>
+      </div>
+    </section>
+    <section className="publishing-section" aria-labelledby="publishing-heading">
+      <div className="shell">
+        <div className="section-heading"><div><p className="eyebrow">KNOWLEDGE TO APPLICATION</p><h2 id="publishing-heading">One source of thought.<br/><em>Many forms of value.</em></h2></div><p>Our editorial approach is to preserve the source, examine the reasoning and develop useful applications without losing provenance. This is a guiding framework, not a claim of an automated publishing platform.</p></div>
+        <ol className="publishing-steps">
+          <li><h3>Capture</h3><p>Record the question, source and original context.</p></li>
+          <li><h3>Review</h3><p>Check evidence, reasoning, limitations and permissions.</p></li>
+          <li><h3>Publish</h3><p>Share appropriate, reviewed knowledge with clear provenance.</p></li>
+          <li><h3>Transform</h3><p>Explore suitable applications in research, products, services or learning.</p></li>
+        </ol>
+        <a className="text-link" href="/research#publication-principles">Explore our publication principles</a>
       </div>
     </section>
     <section id="about" className="section shell about"><div><p className="eyebrow muted">WHO WE ARE</p><h2>Complexity, made<br/><em>constructive.</em></h2></div><div><p className="about-lede">Maxyron brings research, systems thinking and engineering together to address problems that require both careful analysis and practical implementation.</p><p>Our work spans applied research, AI development, workflow automation and knowledge architecture. We focus on solutions that can be understood, evaluated and maintained—not complexity for its own sake.</p><a className="text-link dark-link" href="mailto:hello@maxyron.com?subject=MAXYRON%20enquiry">Work with us</a></div></section>

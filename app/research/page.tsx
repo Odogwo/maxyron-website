@@ -31,7 +31,7 @@ const areas = [
 ];
 
 export default function ResearchPage() {
-  return <main>
+  return <main className="editorial-page">
     <header className="site-header"><div className="shell nav">
       <a className="wordmark" href="/" aria-label="MAXYRON home"><span className="mark">M<span>.</span></span><span>MAXYRON</span></a>
       <nav aria-label="Main navigation"><a href="/">Home</a><a href="/services">Services</a><a href="/products">Products</a><a href="/learning">Learning</a><a href="/research" aria-current="page">Research</a><a href="mailto:hello@maxyron.com?subject=MAXYRON%20enquiry">Contact</a></nav>
@@ -40,7 +40,7 @@ export default function ResearchPage() {
 
     <section className="research-hero"><div className="shell">
       <p className="eyebrow"><span className="pulse"/> RESEARCH / KNOWLEDGE / UNDERSTANDING</p>
-      <h1>Inquiry that<br/><em>informs action.</em></h1>
+      <h1>Explore by field.<br/><em>Discover by connection.</em></h1>
       <p>MAXYRON brings together research, knowledge architecture and disciplined reasoning. We develop intellectual foundations that can inform decisions, guide systems and deepen understanding across relevant fields.</p>
     </div></section>
 
@@ -50,7 +50,7 @@ export default function ResearchPage() {
         <p>This section describes areas of inquiry and a future publication framework. It does not represent a catalogue of peer-reviewed papers or completed client studies.</p></div>
     </section>
 
-    <section className="research-areas"><div className="shell">
+    <section id="research-fields" className="research-areas"><div className="shell">
       <div className="research-heading"><p className="eyebrow muted">AREAS OF INQUIRY</p><h2>Connected fields.<br/>Distinct standards of evidence.</h2></div>
       <div className="research-area-grid">{areas.map((a)=><article className="research-area" key={a.number}>
         <span className="research-area-label">{a.number} / {a.label}</span>
@@ -60,7 +60,7 @@ export default function ResearchPage() {
       </article>)}</div>
     </div></section>
 
-    <section className="shell research-integrity">
+    <section id="publication-principles" className="shell research-integrity">
       <div><p className="eyebrow muted">PUBLICATION PRINCIPLES</p><h2>Evidence, interpretation<br/>and reflection are not the same.</h2></div>
       <div><p>Empirical findings require suitable methods and attributable evidence. Philosophical arguments require clear premises and coherent reasoning. Biblical and religious interpretations should identify their textual and theological basis. Personal reflections should be presented as reflections.</p>
       <p>As MAXYRON develops its publication catalogue, material should have an identifiable owner, source basis, version, corrections history and appropriate review. Related insights should improve a canonical article rather than create unnecessary duplicates.</p></div>

@@ -17,7 +17,7 @@ const domains = [
 ];
 
 export default function LearningPage() {
-  return <main>
+  return <main className="editorial-page">
     <header className="site-header"><div className="shell nav">
       <a className="wordmark" href="/" aria-label="MAXYRON home"><span className="mark">M<span>.</span></span><span>MAXYRON</span></a>
       <nav aria-label="Main navigation"><a href="/">Home</a><a href="/services">Services</a><a href="/products">Products</a><a href="/learning" aria-current="page">Learning</a><a href="/research">Research</a><a href="/#about">About</a><a href="mailto:hello@maxyron.com?subject=MAXYRON%20enquiry">Contact</a></nav>
@@ -48,7 +48,7 @@ export default function LearningPage() {
         <a className="text-link dark-link" href="mailto:hello@maxyron.com?subject=MAXYRON%20learning%20enquiry">Discuss learning systems <span aria-hidden="true">↗</span></a>
       </div><div className="learning-feature-motif" aria-hidden="true"><span>BUILD</span><span>LEARN</span><span>MASTER</span></div></article>
     </div></section>
-    <section className="shell learning-domains">
+    <section id="learning-domains" className="shell learning-domains">
       <div className="learning-section-head"><p className="eyebrow muted">DOMAIN PORTFOLIO</p><h2>Knowledge across disciplines.</h2><p>These domains have independent knowledge owners and differing development stages. Listing a subject does not establish that a finished course or application is available.</p></div>
       <div className="learning-grid">{domains.map((domain)=><article key={domain.title} className="learning-domain">
         <span className="learning-area">{domain.area}</span><h3>{domain.title}</h3><p>{domain.description}</p><span className="learning-state">{domain.status}</span>

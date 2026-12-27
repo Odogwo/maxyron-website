@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import './globals.css';
+import './editorial.css';
 
 const siteUrl = 'https://maxyron.com';
 const title = 'Maxyron | AI Engineering, Automation & Research';

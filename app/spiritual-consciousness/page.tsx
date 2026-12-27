@@ -14,7 +14,7 @@ const domains = [
 ];
 
 export default function SpiritualConsciousnessPage() {
-  return <main style={{maxWidth:960,margin:'0 auto',padding:'3rem 1.5rem',lineHeight:1.65}}>
+  return <main className="editorial-page spiritual-editorial" style={{maxWidth:960,margin:'0 auto',padding:'3rem 1.5rem',lineHeight:1.65}}>
     <nav aria-label="Breadcrumb"><a href="/">MAXYRON</a> / <a href="/learning">Learning</a> / Spiritual Consciousness</nav>
     <header style={{margin:'4rem 0 3rem'}}>
       <p style={{letterSpacing:'.14em',textTransform:'uppercase'}}>Knowledge · Reflection · Practice</p>

@@ -29,7 +29,7 @@ const candidates = [
 ];
 
 export default function ProductsPage() {
-  return <main>
+  return <main className="editorial-page">
     <header className="site-header"><div className="shell nav">
       <a className="wordmark" href="/" aria-label="MAXYRON home"><span className="mark">M<span>.</span></span><span>MAXYRON</span></a>
       <nav aria-label="Main navigation"><a href="/">Home</a><a href="/services">Services</a><a href="/products" aria-current="page">Products</a><a href="/learning">Learning</a><a href="/research">Research</a><a href="/#about">About</a><a href="mailto:hello@maxyron.com?subject=MAXYRON%20enquiry">Contact</a></nav>
@@ -37,7 +37,7 @@ export default function ProductsPage() {
     </div></header>
     <section className="products-hero"><div className="shell">
       <p className="eyebrow"><span className="pulse"/> PRODUCTS / DEMONSTRATIONS / DEVELOPMENT</p>
-      <h1>Systems worth<br/><em>putting to work.</em></h1>
+      <h1>Knowledge<br/><em>you can use.</em></h1>
       <p>MAXYRON develops intelligent applications, research tools and knowledge technologies. This portfolio distinguishes working demonstrations from projects still under development or evaluation.</p>
     </div></section>
 
