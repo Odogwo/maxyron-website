@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import '../products/products.css';
 
 export const metadata: Metadata = {
   title: 'MAPSA | MAXYRON',
