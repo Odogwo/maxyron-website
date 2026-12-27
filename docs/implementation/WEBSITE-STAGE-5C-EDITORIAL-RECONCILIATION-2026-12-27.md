@@ -46,3 +46,8 @@ Website CI is active but its push and pull_request triggers target main. Vercel 
 - All preexisting static href destinations, including mailto and approved external routes, remain present.
 - Local HTTP: /, /services, /products, /learning, /research, /spiritual-consciousness, /sitemap.xml and /robots.txt returned 200; /infrastructure returned 307 (redirect not followed).
 - Generated homepage response contains revised headline, laboratory, field-discovery and publishing framework. Visual rendering on MacBook remains pending; no assertion of pixel-level parity or deployed changes.
+
+## Owner palette refinement — amber emphasis
+
+The owner requested amber across the pages, less deep navy and selective burnt orange. Use amber #ffb643 as a recurring visible accent; warm amber #fff1d9 for broad backgrounds; teal and lime as the existing brand anchors; deep navy as a focal point rather than a dominant full-page surface. Keep the original navy method panel and dark navy typography. The homepage Current Work section is warm amber with teal action and amber status styling; publishing uses warm ivory with amber border. Corporate pages use amber header actions and hero bands, amber product/learning feature motifs, alternating amber card accents, and dark teal rather than navy for dark service/research sections and footers. Burnt orange remains confined to selected editorial accents; no new content or functionality was introduced. Selected text/background pairs passed 4.5:1 contrast checks. Actual desktop/mobile visual acceptance remains pending.
+Rebuilt after palette refinement: production build and all five existing regression scripts passed. No deployment or GitHub Actions was requested.

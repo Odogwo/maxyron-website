@@ -238,3 +238,5 @@ Drawbridge-inspired homepage implementation and local acceptance instructions: [
 ## 2026-12-27 — Stage 5C editorial reconciliation (development only)
 
 Expanded the Drawbridge-inspired design to corporate overview routes, refined editorial language, added interdisciplinary field pathways and a provenance-conscious publishing framework. Public maturity boundaries and private MAPSA governance remain unchanged. [Stage 5C implementation and local review](implementation/WEBSITE-STAGE-5C-EDITORIAL-RECONCILIATION-2026-12-27.md). MacBook visual acceptance pending; no production rollout.
+
+- **Owner palette refinement:** Amber more visible across corporate pages; deep navy reduced to focused elements; original teal and lime retained; burnt orange used selectively. Development-only CSS refinement, pending local visual acceptance.

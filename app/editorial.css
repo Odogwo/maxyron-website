@@ -4,6 +4,8 @@
   --editorial-navy: #0b2133;
   --editorial-deep: #091a29;
   --editorial-amber: #ffb643;
+  --editorial-amber-soft: #fff1d9;
+  --editorial-teal-dark: #103b40;
   --editorial-orange: #a94b17;
   --editorial-muted: #4d6368;
   --editorial-serif: Georgia, 'Times New Roman', serif;
@@ -12,11 +14,11 @@
 .editorial-page .site-header { background: var(--paper); }
 .editorial-page .site-header .mark { background: var(--teal); }
 .editorial-page .site-header nav { gap: 20px; color: var(--editorial-navy); }
-.editorial-page .nav-cta { background: var(--editorial-navy); color: white; border-color: var(--editorial-navy); white-space: nowrap; }
+.editorial-page .nav-cta { background: var(--editorial-amber); color: var(--editorial-navy); border-color: var(--editorial-amber); white-space: nowrap; }
 .editorial-page .eyebrow { font-size: .75rem; letter-spacing: .13em; line-height: 1.5; }
 .editorial-page :is(.service-hero, .products-hero, .research-hero, .learning-hero) {
-  background: var(--paper);
-  border-bottom: 5px solid var(--editorial-amber);
+  background: linear-gradient(180deg, var(--paper) 45%, #fff8ea);
+  border-bottom: 8px solid var(--editorial-amber);
   padding: clamp(64px, 8vw, 105px) 0;
 }
 .editorial-page :is(.service-hero, .products-hero, .research-hero, .learning-hero) h1 {
@@ -40,21 +42,26 @@ main.editorial-page h2 { font-family: var(--editorial-serif); font-weight: 400; 
 .editorial-page :is(.product-candidate, .research-area, .learning-domain) p { color: var(--editorial-muted); font-size: 1rem; line-height: 1.7; }
 .editorial-page :is(.product-feature-card, .learning-feature-card) { border-radius: 3px; }
 .editorial-page :is(.product-feature-card, .learning-feature-card) p:not(.product-caution), .editorial-page .service-entry-body ul { font-size: 1rem; color: var(--editorial-muted); }
-.editorial-page .product-feature-art { background: radial-gradient(circle at center, #176b66, var(--editorial-navy)); }
-.editorial-page .art-label { color: var(--editorial-amber); }
-.editorial-page .learning-feature-motif { background: var(--editorial-navy); color: white; border-top: 5px solid var(--editorial-amber); }
-.editorial-page :is(.products-candidates, .research-areas, .learning-feature) { background: #edf1eb; }
+.editorial-page .product-feature-art { background: radial-gradient(circle at center, #ffe4a9, var(--editorial-amber)); }
+.editorial-page .art-ring { border-color: #8e642c; }
+.editorial-page .art-core { color: var(--editorial-navy); }
+.editorial-page .art-label { color: var(--editorial-navy); }
+.editorial-page .learning-feature-motif { background: var(--editorial-amber); color: var(--editorial-navy); border-top: 5px solid var(--teal); }
+.editorial-page .learning-feature-motif span:nth-child(2) { color: var(--editorial-navy); }
+.editorial-page :is(.products-candidates, .research-areas, .learning-feature) { background: var(--editorial-amber-soft); }
+.editorial-page :is(.product-candidate, .research-area, .learning-domain):nth-child(even) { border-top-color: var(--editorial-amber); }
+.editorial-page :is(.service-entry-head > span, .candidate-category, .research-area-label, .learning-area) { color: var(--editorial-orange); }
 .editorial-page :is(.candidate-status, .product-status, .learning-state) { font-size: .75rem; line-height: 1.4; }
 .editorial-page :is(.candidate-category, .research-area-label, .research-area-detail, .learning-area, .learning-tag, .service-entry-head > span) { font-size: .75rem; }
 .editorial-page .research-area-detail { color: var(--editorial-muted); }
-.editorial-page :is(.dark-section, .research-pathways) { background: var(--editorial-navy); color: white; }
+.editorial-page :is(.dark-section, .research-pathways) { background: var(--editorial-teal-dark); color: white; border-top: 5px solid var(--editorial-amber); }
 .editorial-page :is(.dark-section, .research-pathways) .eyebrow { color: var(--editorial-amber); }
 .editorial-page .dark-section h2 em { color: var(--lime); font-style: italic; }
 .editorial-page :is(.dark-section, .research-pathways) a:focus-visible { outline-color: var(--lime); }
 .editorial-page .contact-section { background: var(--lime); }
 .editorial-page .contact-section .button { background: var(--editorial-navy); white-space: normal; }
 .editorial-page .contact-section a:focus-visible { outline-color: var(--editorial-navy); }
-.editorial-page .footer { background: var(--editorial-deep); }
+.editorial-page .footer { background: var(--editorial-teal-dark); border-top: 5px solid var(--editorial-amber); }
 .editorial-page .footer-links { flex-wrap: wrap; gap: 18px 24px; }
 .editorial-page .footer a:hover { color: var(--lime); }
 .editorial-page .button { font-size: .9rem; min-height: 48px; line-height: 1.4; border-radius: 3px; }
@@ -63,6 +70,7 @@ main.editorial-page h2 { font-family: var(--editorial-serif); font-weight: 400; 
 .editorial-page.spiritual-editorial h3 { font-family: var(--editorial-serif); font-weight: 400; }
 .editorial-page.spiritual-editorial header { border-bottom: 5px solid var(--editorial-amber); padding-bottom: 28px; }
 .editorial-page.spiritual-editorial article { background: #fbfcf9; border-top: 4px solid var(--teal) !important; }
+.editorial-page.spiritual-editorial article:nth-child(even) { background: var(--editorial-amber-soft); border-top-color: var(--editorial-amber) !important; }
 .editorial-page.spiritual-editorial a { color: var(--teal); text-decoration: underline; text-underline-offset: 4px; }
 .editorial-page.spiritual-editorial nav { flex-wrap: wrap; gap: 10px; }
 @media (max-width: 1100px) { .editorial-page .site-header nav { gap: 12px 18px; } }
