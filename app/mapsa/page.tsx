@@ -41,23 +41,35 @@ export default function MapsaPage() {
           </div>
         </section>
 
-        <section className="section shell" aria-label="MAPSA programme areas">
+        <section className="section shell" aria-labelledby="commercial-areas">
+          <h2 id="commercial-areas">Commercial areas</h2>
+          <p>MAPSA has 27 registered candidates in development across three areas.</p>
           <div className="service-grid">
             <article className="service">
-              <h2>AI Products</h2>
+              <h3>AI Products</h3>
               <p>Explore reusable tools that support research, knowledge work and AI verification.</p>
               <a className="text-link dark-link" href="/products">Browse products</a>
             </article>
             <article className="service">
-              <h2>AI Services</h2>
+              <h3>AI Services</h3>
               <p>Get help identifying where AI could be useful, mapping workflows and designing an implementation.</p>
               <a className="text-link dark-link" href="/services">Browse services</a>
             </article>
             <article className="service">
-              <h2>Business Agents</h2>
+              <h3>Business Agents</h3>
               <p>Discuss agents that can assist with specific tasks such as answering routine enquiries or preparing research briefs.</p>
               <a className="text-link dark-link" href="/services#ai-engineering">Explore agent development</a>
             </article>
+          </div>
+        </section>
+
+        <section className="section shell" aria-labelledby="enterprise-capability">
+          <div className="section-heading">
+            <div>
+              <p className="eyebrow muted">ENTERPRISE CAPABILITY DEVELOPMENT</p>
+              <h2 id="enterprise-capability">MAPSA-SAP</h2>
+            </div>
+            <p>MAPSA’s Enterprise Systems and AI Integration subprogramme develops capability in SAP foundations, SAP Basis, SAP Business Technology Platform and enterprise AI. Commercial validation is a later stage.</p>
           </div>
         </section>
 
