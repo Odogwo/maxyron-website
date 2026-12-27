@@ -78,6 +78,7 @@ export default function ServicesPage() {
       </div>
     </section>
 
+    <section className="section shell" aria-label="MAPSA commercial programme"><p className="eyebrow muted">COMMERCIAL PROGRAMME</p><h2>AI products, services and business agents.</h2><p>Explore MAPSA, including enterprise capability development and proposed AI readiness assessments.</p><a className="button primary" href="/mapsa">Explore MAPSA</a></section>
     <section className="dark-section"><div className="shell service-method">
       <div><p className="eyebrow">HOW WE WORK</p><h2>Understand.<br/><em>Architect. Engineer. Evolve.</em></h2></div>
       <div><p>We agree on the question, intended users, requirements, deliverables and evidence of success before choosing technology or methods. Appropriate review, testing and handover are part of the engagement.</p><a className="button light" href="/#approach">Explore our method <span aria-hidden="true">↗</span></a></div>
