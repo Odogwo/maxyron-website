@@ -15,7 +15,7 @@ const frameworks = [
     title: 'Global Integrative Education Standard',
     domain: 'Education & Human Capability',
     status: 'Conceptual framework — validation pending',
-    summary: 'An evolving capability-based approach to understanding education beyond credentials, with proposed multidimensional assessment methods.',
+    summary: 'A conceptual research direction exploring education beyond credentials, with proposed multidimensional assessment methods.',
     href: '/research/frameworks/gies',
   },
 ];

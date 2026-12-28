@@ -59,13 +59,28 @@ export default function MapsaPage() {
           </div>
         </section>
 
+        <section className="section shell" aria-labelledby="workstreams">
+          <h2 id="workstreams">From opportunity to working systems.</h2>
+          <p>Two complementary workstreams support all three commercial areas. They are not additional product categories.</p>
+          <div className="product-candidate-grid">
+            <article className="product-candidate">
+              <h3>Content &amp; Commercial Development</h3>
+              <p>Understand practical needs, define suitable offerings and clarify the scope and expected outcomes.</p>
+            </article>
+            <article className="product-candidate">
+              <h3>Engineering &amp; Website</h3>
+              <p>Design, build, test and communicate solutions, with evidence and release review before wider availability.</p>
+            </article>
+          </div>
+        </section>
+
         <section className="section shell" aria-labelledby="enterprise-capability">
           <div className="section-heading">
             <div>
               <p className="eyebrow muted">ENTERPRISE CAPABILITY DEVELOPMENT</p>
               <h2 id="enterprise-capability">MAPSA-SAP</h2>
             </div>
-            <p>MAPSA’s Enterprise Systems and AI Integration subprogramme develops capability in SAP foundations, SAP Basis, SAP Business Technology Platform and enterprise AI. Commercial validation is a later stage.</p>
+            <p>MAPSA’s Enterprise Systems and AI Integration subprogramme develops capability in SAP foundations, SAP Basis, SAP Business Technology Platform and enterprise AI. This is capability development, not an announced SAP certification or commercial integration service.</p>
           </div>
         </section>
 

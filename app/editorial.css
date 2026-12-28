@@ -94,7 +94,7 @@ main.editorial-page h2 { font-family: var(--editorial-serif); font-weight: 400; 
 .framework-page .framework-breadcrumb { flex-wrap:wrap; overflow-wrap:anywhere; }
 .framework-page .framework-card, .framework-page .framework-panel { min-width:0; overflow-wrap:break-word; }
 .bible-experience .bible-intro { background:#fff8ea; border-bottom:5px solid var(--editorial-amber); padding:clamp(20px,4vw,40px); margin-top:24px; }
-.bible-experience .bible-controls { display:flex; flex-wrap:wrap; gap:16px; margin-block:20px; align-items:end; }
+.bible-experience .bible-controls { display:flex; flex-wrap:wrap; gap:16px; margin-block:20px; align-items:flex-end; }
 .bible-experience .bible-controls label { display:grid; gap:6px; flex:1 1 180px; min-width:0; }
 .bible-experience .bible-controls :is(input,select) { width:100%; min-width:0; min-height:44px; padding:10px; border:1px solid #7c9289; border-radius:3px; background:white; color:var(--editorial-navy); font:inherit; }
 .bible-experience .bible-controls :is(input,select):focus-visible { outline:2px solid var(--teal); outline-offset:3px; }

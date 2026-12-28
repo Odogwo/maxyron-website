@@ -74,7 +74,7 @@ export default function Home() {
           <span className="work-status available">Interactive demonstration</span>
         </article>
         <article className="work-row"><div className="work-category">RESEARCH</div><div><h3>SEKA</h3><p>A research workflow and evidence-oriented scholarly system being evaluated for inclusion in the MAXYRON portfolio.</p></div><span className="work-status">Under development</span></article>
-        <article className="work-row"><div className="work-category">KNOWLEDGE</div><div><h3>KEMAS</h3><p>A knowledge extraction and mastery system exploring how captured material becomes structured, examinable understanding.</p></div><span className="work-status">Under development</span></article>
+        <article className="work-row"><div className="work-category">KNOWLEDGE</div><div><h3>KEMAS</h3><p>A knowledge extraction and mastery system exploring how source material becomes structured understanding, with review before acceptance.</p></div><span className="work-status">Under development</span></article>
         <a className="work-more" href="/products">Explore the product portfolio</a>
       </div>
     </section>

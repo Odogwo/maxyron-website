@@ -240,3 +240,7 @@ Drawbridge-inspired homepage implementation and local acceptance instructions: [
 Expanded the Drawbridge-inspired design to corporate overview routes, refined editorial language, added interdisciplinary field pathways and a provenance-conscious publishing framework. Public maturity boundaries and private MAPSA governance remain unchanged. [Stage 5C implementation and local review](implementation/WEBSITE-STAGE-5C-EDITORIAL-RECONCILIATION-2026-12-27.md). MacBook visual acceptance pending; no production rollout.
 
 - **Owner palette refinement:** Amber more visible across corporate pages; deep navy reduced to focused elements; original teal and lime retained; burnt orange used selectively. Development-only CSS refinement, pending local visual acceptance.
+
+## 2026-12-28 — Stage 6C portfolio reconciliation
+
+Existing public-introduction boundaries reconciled, MAPSA workstream overview clarified, protected Learning overview registered, and GIES research maturity wording corrected. Retain previously approved public demonstration only; independent product ownership and publication gates remain unchanged. Local reconstructed-source production build, TypeScript, six regression scripts and rendered HTTP route/anchor checks passed. Desktop/mobile browser acceptance and a fresh external-link review remain open. [Stage 6C verification and MacBook instructions](implementation/WEBSITE-STAGE-6C-PORTFOLIO-RECONCILIATION.md). Development branch only; no production rollout.

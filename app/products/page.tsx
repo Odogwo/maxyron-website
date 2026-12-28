@@ -18,7 +18,7 @@ const candidates = [
     name: 'KEMAS',
     category: 'Knowledge Platforms',
     status: 'Under development',
-    description: 'A knowledge extraction and mastery system exploring how captured material can become structured, examinable understanding.',
+    description: 'A knowledge extraction and mastery system exploring source-linked knowledge candidates and structured understanding. Candidate outputs require human review; independent mastery is not established.',
   },
   {
     name: 'Psychology Knowledge Mastery',

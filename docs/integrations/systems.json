@@ -2,7 +2,7 @@
   "schema_version": 1,
   "owner": "Odogwo/maxyron-website",
   "purpose": "Canonical corporate-site integration status only; product architecture stays in owner repositories; portfolio classification stays in portfolio register",
-  "reviewed_on": "2026-11-07",
+  "reviewed_on": "2026-12-28",
   "records": [
     {
       "system_id": "MX-WEB-001",
@@ -33,7 +33,7 @@
         "docs/ARCHITECTURE.md"
       ],
       "learning_owner": null,
-      "next_gate": "Verify current production deployment commit and independently test five corporate routes"
+      "next_gate": "Verify the development branch locally, obtain desktop/mobile owner acceptance, then separately approve production release."
     },
     {
       "system_id": "MX-APP-001",
@@ -64,7 +64,7 @@
         "Odogwo/ai-verification-capacity-diagnostic/index.html"
       ],
       "learning_owner": "Odogwo/maxyron-ai",
-      "next_gate": "Recheck latest production version plus mobile keyboard and print behavior; do not claim independent audit"
+      "next_gate": "Recheck latest production version plus mobile keyboard and print behavior; keep unvalidated screening caveat; do not infer empirical calibration."
     },
     {
       "system_id": "MX-APP-002",
@@ -254,6 +254,36 @@
       ],
       "learning_owner": "Odogwo/Computer-Science-OS",
       "next_gate": "Assess battery/power and backups; consider a sanitized approved case study but never publish private node access"
+    },
+    {
+      "system_id": "MX-APP-025",
+      "name": "MAXYRON Learning",
+      "kind": "independent-learning-app",
+      "owner_repo": "Odogwo/maxyron-learning",
+      "hosting": {
+        "provider": "protected pilot",
+        "candidate_url": null,
+        "approved_public_url": null,
+        "evidence": "dated operator-reported pilot verification"
+      },
+      "website_entry": {
+        "website_route": "/learning",
+        "state": "listed-only",
+        "source_file": "app/learning/page.tsx",
+        "display_name": "MAXYRON Learning"
+      },
+      "return_navigation": {
+        "target": "https://maxyron.com/learning",
+        "state": "pending"
+      },
+      "access": "protected-pilot-registration-closed",
+      "readiness": "limited-pilot-verification-not-public-onboarding",
+      "verified_on": "2026-11-29",
+      "evidence_refs": [
+        "docs/implementation/WEBSITE-STAGE-6B04-LEARNING.md"
+      ],
+      "learning_owner": "Odogwo/maxyron-learning",
+      "next_gate": "Verify external learner access and separately approve public onboarding. No direct sign-in or registration link."
     }
   ]
 }

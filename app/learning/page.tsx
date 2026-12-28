@@ -34,7 +34,7 @@ export default function LearningPage() {
         <span className="learning-tag">INDEPENDENT LEARNING APPLICATION</span>
         <h3>From study to demonstrated capability.</h3>
         <p>A developing learning environment for structured study, practice, reflection and evidence of mastery. Learner accounts and private journals are managed separately from this corporate website.</p>
-        <p>Protected pilot testing is in progress. Public registration is closed; access for additional learners requires review.</p>
+        <p>Sign-in and private journal persistence have been tested in a protected pilot. Public registration is closed; additional learner access requires separate review.</p>
         <a className="text-link dark-link" href="mailto:hello@maxyron.com?subject=MAXYRON%20Learning%20pilot%20enquiry">Enquire about the learning pilot <span aria-hidden="true">↗</span></a>
       </div><div className="learning-feature-motif" aria-hidden="true"><span>STUDY</span><span>PRACTISE</span><span>REFLECT</span></div></article>
     </div></section>
