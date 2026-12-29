@@ -6,7 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "verify:local": "npm run build && tsc --noEmit && node scripts/validate-integration-registry.mjs && node scripts/verify-editorial-reconciliation.mjs && node scripts/verify-homepage-reconciliation.mjs && node scripts/verify-portfolio-boundaries.mjs && node scripts/verify-site-structure.mjs && node scripts/verify-spiritual-route.mjs",
+    "verify:routes": "node scripts/verify-local-routes.mjs"
   },
   "dependencies": {
     "next": "^15.5.0",

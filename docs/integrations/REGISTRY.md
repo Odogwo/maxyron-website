@@ -148,3 +148,7 @@ The user confirmed that the **Back to MAXYRON Products** link works on the deplo
 ## 2026-12-28 — Stage 6C: protected Learning overview
 
 The [systems manifest](systems.json) now includes MX-APP-025 MAXYRON Learning, with the corporate overview at `/learning` and an enquiry email only. The dated pilot record supports tested sign-in and private journal persistence, but not open registration, independently verified external learner onboarding or a public application URL. No authentication or database functionality was transferred to this repository. The existing approved public diagnostic link and SEKA/Psychology integration deferral remain unchanged. Historical registry entries above are retained as provenance. See [Stage 6C](../implementation/WEBSITE-STAGE-6C-PORTFOLIO-RECONCILIATION.md).
+
+## 2026-12-29 — Stage 6D integration recheck
+
+The approved AI diagnostic opened in a live browser without a login prompt; Products and Home return destinations opened correctly. Full scoring, mobile interaction and anonymous access were not retested. The corporate Infrastructure shortcut now uses the current owner-restricted Site destination (local GET/HEAD verified); owner access policy remains unchanged. Learning hosting protection remains enabled; no public enrolment link is approved. See [Stage 6D evidence and acceptance](../implementation/WEBSITE-STAGE-6D-INTEGRATION-AND-ACCEPTANCE.md).

@@ -1,4 +1,4 @@
-const controlCentre = 'https://maxyron-infrastructure.drawbridige.chatgpt.site';
+const controlCentre = 'https://maxyron-infrastructure.maxyron.chatgpt.site';
 
 export function GET() {
   return new Response(null, {

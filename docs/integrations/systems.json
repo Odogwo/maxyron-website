@@ -2,7 +2,7 @@
   "schema_version": 1,
   "owner": "Odogwo/maxyron-website",
   "purpose": "Canonical corporate-site integration status only; product architecture stays in owner repositories; portfolio classification stays in portfolio register",
-  "reviewed_on": "2026-12-28",
+  "reviewed_on": "2026-12-29",
   "records": [
     {
       "system_id": "MX-WEB-001",
@@ -44,7 +44,7 @@
         "provider": "Vercel",
         "candidate_url": "https://maxyron-ai-verification.vercel.app/",
         "approved_public_url": "https://maxyron-ai-verification.vercel.app/",
-        "evidence": "user-confirmed"
+        "evidence": "user-confirmed and live-browser-rechecked"
       },
       "website_entry": {
         "website_route": "/products",
@@ -58,13 +58,14 @@
       },
       "access": "public-demo",
       "readiness": "self-reported-prototype-not-certified",
-      "verified_on": "2026-11-06",
+      "verified_on": "2026-12-29",
       "evidence_refs": [
         "docs/integrations/REGISTRY.md",
-        "Odogwo/ai-verification-capacity-diagnostic/index.html"
+        "Odogwo/ai-verification-capacity-diagnostic/index.html",
+        "docs/implementation/WEBSITE-STAGE-6D-INTEGRATION-AND-ACCEPTANCE.md"
       ],
       "learning_owner": "Odogwo/maxyron-ai",
-      "next_gate": "Recheck latest production version plus mobile keyboard and print behavior; keep unvalidated screening caveat; do not infer empirical calibration."
+      "next_gate": "Retain self-report prototype caveat; product mobile, keyboard and print QA and empirical validation remain separate product-owner gates."
     },
     {
       "system_id": "MX-APP-002",

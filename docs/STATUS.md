@@ -244,3 +244,7 @@ Expanded the Drawbridge-inspired design to corporate overview routes, refined ed
 ## 2026-12-28 — Stage 6C portfolio reconciliation
 
 Existing public-introduction boundaries reconciled, MAPSA workstream overview clarified, protected Learning overview registered, and GIES research maturity wording corrected. Retain previously approved public demonstration only; independent product ownership and publication gates remain unchanged. Local reconstructed-source production build, TypeScript, six regression scripts and rendered HTTP route/anchor checks passed. Desktop/mobile browser acceptance and a fresh external-link review remain open. [Stage 6C verification and MacBook instructions](implementation/WEBSITE-STAGE-6C-PORTFOLIO-RECONCILIATION.md). Development branch only; no production rollout.
+
+## 2026-12-29 — Stage 6D integration verification; Stage 6E acceptance handoff
+
+Corrected the private Infrastructure shortcut to the authoritative Site destination and retained restricted access. Live diagnostic interface and both corporate return links rechecked. Production build, TypeScript, six regression scripts and ten local rendered routes passed, including 127 internal links, 30 enquiry links, two approved demo links and canonical redirect headers. [Stage 6D evidence and Stage 6E MacBook checklist](implementation/WEBSITE-STAGE-6D-INTEGRATION-AND-ACCEPTANCE.md). Interactive desktop/mobile acceptance remains pending; no deployment, production merge, public onboarding or remote CI requested.
