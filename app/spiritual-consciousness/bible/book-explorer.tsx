@@ -29,6 +29,7 @@ export default function BibleBookExplorer() {
         <h3 style={{ fontSize: 17, margin: '0 0 6px' }}>{book.name}</h3>
         <p style={{ margin: 0, fontSize: 13 }}>BKA: {book.id}-000-000</p>
         <p style={{ margin: '4px 0 0', fontSize: 12, color: '#526e68' }}>{book.testament}</p>
+        <p><a href={'/spiritual-consciousness/bible/books/' + book.id}>Open {book.name} identity →</a></p>
       </article>)}
     </div>
   </section>;
