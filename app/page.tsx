@@ -36,7 +36,7 @@ export default function Home() {
     <a className="skip-link" href="#main-content">Skip to main content</a>
     <header className="site-header"><div className="shell nav">
       <a className="wordmark" href="/" aria-label="MAXYRON home"><span className="mark">M<span>.</span></span><span>MAXYRON</span></a>
-      <nav aria-label="Main navigation"><a href="/" aria-current="page">Home</a><a href="/services">Services</a><a href="/products">Products</a><a href="/learning">Learning</a><a href="/research">Research</a><a href="#work">Current work</a><a href="#about">About</a><a href="/infrastructure" aria-label="Infrastructure — private owner access">Infrastructure (private)</a><a href="mailto:hello@maxyron.com?subject=MAXYRON%20enquiry">Contact</a></nav>
+      <nav aria-label="Main navigation"><a href="/" aria-current="page">Home</a><a href="/services">Services</a><a href="/products">Products</a><a href="/learning">Learning</a><a href="/research">Research</a><a href="/spiritual-consciousness">Spiritual Consciousness</a><a href="#work">Current work</a><a href="#about">About</a><a href="/infrastructure" aria-label="Infrastructure — private owner access">Infrastructure (private)</a><a href="mailto:hello@maxyron.com?subject=MAXYRON%20enquiry">Contact</a></nav>
       <a className="nav-cta" href="mailto:hello@maxyron.com?subject=MAXYRON%20enquiry">Start a conversation</a>
     </div></header>
     <section className="hero shell" aria-labelledby="hero-heading">

@@ -1,0 +1,3 @@
+# Stage 6E.2 — Navigation and availability
+
+2026-12-30. Adds Spiritual Consciousness to six main navigation menus, connects existing Bible and reflection destinations from Learning, and distinguishes the available book explorer from unavailable online learning functions. Preserves existing breadcrumbs, service order, private infrastructure link and publication boundaries. No new substantive content published. Source inventory and full browser acceptance remain open. No production merge or deployment requested. Verify local build, regression scripts, responsive navigation and book explorer anchor before acceptance.

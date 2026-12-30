@@ -27,10 +27,10 @@ export default function BiblePage() {
     <section aria-label="Bible Knowledge areas" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))', gap: 18, marginTop: 40 }}>
       {areas.map(([title, detail]) => <article key={title} style={{ border: '1px solid #cddbd2', borderRadius: 12, padding: 25, background: 'white' }}>
         <h2 style={{ fontSize: 22, marginTop: 0 }}>{title}</h2><p style={{ lineHeight: 1.7 }}>{detail}</p>
-        <span style={{ color: '#667875', fontSize: 13 }}>Source integration pending validation</span>
+        <span style={{ color: '#667875', fontSize: 13 }}>{title === "66-Book Explorer" ? "Available prototype" : "Not available online yet"}</span>{title === "66-Book Explorer" && <p><a href="#book-explorer">Open book explorer →</a></p>}
       </article>)}
     </section>
-    <BibleBookExplorer />
+    <div id="book-explorer"><BibleBookExplorer /></div>
     <aside style={{marginTop:38,padding:24,background:"#fff1d9",borderLeft:"4px solid #ffb643"}}><h2>Source integration status</h2><p>Book coordinates are preserved from the November 2026 reviewed registry. Current source integration and content publication require separate approval. No private source records are loaded.</p></aside>
     <p><Link href="/spiritual-consciousness">Return to Spiritual Consciousness</Link></p>
   </main>;
