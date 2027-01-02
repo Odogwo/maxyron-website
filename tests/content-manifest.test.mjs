@@ -1,0 +1,16 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { validateManifest, objectChecksum } from '../lib/content/validate-manifest.mjs';
+const fixture = () => ({id:'TEST-001',type:'article',source:{repository:'example/fixture',commit:'a'.repeat(40),path:'fixture.md'},attribution:'Synthetic test only',epistemicCategory:'hypothesis',rights:{status:'cleared',basis:'Synthetic fixture'},privacy:'public',review:{status:'approved',reviewer:'Fixture reviewer',date:'2027-01-02'},revision:'1',approvedFields:{title:'Test',summary:'Test summary',body:'Test body'},relatedIds:[]});
+const seal = o => ({...o,checksum:objectChecksum(o)});
+const trusted = new Map([['example/fixture@'+'a'.repeat(40)+':fixture.md',true]]);
+const run = (objects, approved=objects.map(o=>o.checksum), sources=trusted) => validateManifest({version:1,objects},{trustedSources:sources,approvedChecksums:new Set(approved)});
+test('empty manifest safe',()=>assert.deepEqual(run([]),[]));
+test('reviewed fixture projects approved fields only',()=>{const [o]=run([seal(fixture())]);assert.equal(o.body,'Test body');assert.equal(o.source,undefined);assert.equal(o.review,undefined)});
+for(const [name,mutate] of Object.entries({private:o=>o.privacy='private',rights:o=>o.rights.status='pending',review:o=>o.review.status='pending',date:o=>o.review.date='2027-02-30',source:o=>o.source.path='missing.md',traversal:o=>o.source.path='../fixture.md',classification:o=>o.epistemicCategory='unknown',extra:o=>o.secret='secret',fields:o=>o.approvedFields.privateNote='secret',relationship:o=>o.relatedIds=['MISSING-001']})) test('reject '+name,()=>{let o=fixture();mutate(o);assert.throws(()=>run([seal(o)]))});
+test('reject duplicate',()=>{let o=seal(fixture());assert.throws(()=>run([o,o]))});
+test('reject changed content',()=>{let o=seal(fixture());o.approvedFields.body='changed';assert.throws(()=>run([o]))});
+test('reject unapproved checksum',()=>assert.throws(()=>run([seal(fixture())],[])));
+test('reject unverified source',()=>assert.throws(()=>run([seal(fixture())],undefined,new Map())));
+test('reject unknown version',()=>assert.throws(()=>validateManifest({version:2,objects:[]},{trustedSources:trusted,approvedChecksums:new Set()})));
+test('reject missing independent inputs',()=>assert.throws(()=>validateManifest({version:1,objects:[]})));
